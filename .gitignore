@@ -1,0 +1,22 @@
+# 一般的な除外パターン
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# IDEやエディタ
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+desktop.ini
+
+# ビルド出力
+build/
+dist/
+*.exe
+*.dll
+
